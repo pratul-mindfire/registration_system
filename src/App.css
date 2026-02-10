@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Left Panel */
+.left-panel {
+  width: 30%;
+  padding: 30px;
+  background-color: lightgray;
+}
+
+.left-panel h2 {
+  margin-bottom: 20px;
+}
+
+.left-panel form {
+  display: flex;
+  flex-direction: column;
+}
+
+.left-panel input {
+  margin-bottom: 15px;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 10px;
+}
+
+.left-panel button {
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border-radius: 10px;
+}
+
+.left-panel button:hover {
+  background-color: #0056b3;
+}
+
+/* Right Panel */
+.right-panel {
+  width: 70%;
+  padding: 30px;
+  background-color: #ffffff;
+}
+
+.right-panel table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.right-panel th,
+.right-panel td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.right-panel th {
+  background-color: #f0f0f0;
+}
+
+.error-input {
+  border: 2px solid red;
+}
+
+.error-text {
+  color: red;
+  font-size: 13px;
+  margin-bottom: 10px;
+  display: block;
+}
+.edit-th{
+  width: 15%;
+}
+.edit-btns{
+  display: flex;
+  justify-content: space-between;
+}
+.edit-btn{
+  align-self: flex-start;
+  background-color: #007bff;
+  color: white;
+  padding: 8px;
+  border-radius: 5px;
+}
+.edit-btn:hover {
+  background-color: #0056b3;
+}
+.delete-btn{
+  align-self: flex-end;
+  background-color: hsl(5, 100%, 50%);
+  color: white;
+  padding: 8px;
+  border-radius: 5px;
+}
+.delete-btn:hover {
+  background-color: rgb(214, 2, 2);
+}
+
