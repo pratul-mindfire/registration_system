@@ -103,3 +103,30 @@
   background-color: rgb(214, 2, 2);
 }
 
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .left-panel,
+  .right-panel {
+    width: 100%;
+    padding: 20px;
+  }
+
+  table {
+    min-width: 100%;
+  }
+
+  td:last-child {
+    display: flex;
+    gap: 6px;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    width: 100%;
+    padding: 8px;
+  }
+}
